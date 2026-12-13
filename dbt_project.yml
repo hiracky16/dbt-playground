@@ -32,3 +32,5 @@ models:
       +materialized: view
     marts:
       +materialized: table
+    extracts:
+      +materialized: table

@@ -1,0 +1,9 @@
+name = "jaffle_extract"
+defaultTargets = ["JaffleExtract", "check"]
+
+[[lean_lib]]
+name = "JaffleExtract"
+
+[[lean_exe]]
+name = "check"
+root = "Main"

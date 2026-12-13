@@ -1,0 +1,12 @@
+models:
+  - name: new_customers_2017_01
+    description: >
+      2017年1月に初回注文した顧客の一覧。1行1顧客。
+      dbt のテストは「重複なし・NULL なし」までしか見ないため、
+      抽出ロジックの正しさは lean/ の検証器でチェックする（scripts/verify_extract.sh）。
+    columns:
+      - name: customer_id
+        description: 顧客ID
+        data_tests:
+          - not_null
+          - unique
